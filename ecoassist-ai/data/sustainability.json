@@ -1,0 +1,991 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-12-28",
+  "entries": [
+    {
+      "id": "energy-led-lighting",
+      "topic": "Switch to LED Lighting",
+      "category": "energy",
+      "summary": "Replacing incandescent and halogen bulbs with ENERGY STAR LEDs drastically reduces electricity demand and lasts up to 25 times longer.",
+      "keywords": [
+        "led",
+        "bulb",
+        "bulbs",
+        "light",
+        "lighting",
+        "lamp",
+        "electricity",
+        "watt",
+        "energy",
+        "power",
+        "home"
+      ],
+      "intents": ["reduce_energy", "save_money", "home_efficiency"],
+      "actions": [
+        {
+          "title": "Replace high-usage bulbs first",
+          "description": "Swap the 5 most frequently used incandescent or halogen bulbs in your home with warm-white LED equivalents.",
+          "difficulty": "easy",
+          "estimatedImpact": "Up to 75% less lighting electricity use",
+          "estimatedCo2SavingKgPerYear": 45,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Add motion sensors or timers",
+          "description": "Install occupancy sensors in hallways, bathrooms, and outdoor areas so lights turn off automatically when rooms are empty.",
+          "difficulty": "medium",
+          "estimatedImpact": "15%–30% additional lighting energy savings",
+          "estimatedCo2SavingKgPerYear": 30,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 8,
+        "costSavingLevel": "medium",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 120
+      },
+      "sdgs": [
+        {
+          "number": 7,
+          "reason": "Improves energy efficiency and reduces overall household electricity demand."
+        },
+        {
+          "number": 13,
+          "reason": "Lowers indirect greenhouse gas emissions from fossil-fuel power generation."
+        }
+      ]
+    },
+    {
+      "id": "energy-smart-cooling-heating",
+      "topic": "Optimize Heating, Cooling, and Thermostat Use",
+      "category": "energy",
+      "summary": "Heating and cooling make up nearly half of typical home energy use. Small thermostat adjustments, airflow upkeep, and draft sealing deliver immediate cuts.",
+      "keywords": [
+        "ac",
+        "air conditioning",
+        "cooling",
+        "heating",
+        "heater",
+        "thermostat",
+        "temperature",
+        "fan",
+        "insulation",
+        "electricity",
+        "bill",
+        "energy"
+      ],
+      "intents": ["reduce_energy", "save_money", "home_efficiency"],
+      "actions": [
+        {
+          "title": "Adjust thermostat by 1–2°C",
+          "description": "Raise cooling setpoints by 1–2°C in summer (using ceiling fans) and lower heating setpoints by 1–2°C in winter.",
+          "difficulty": "easy",
+          "estimatedImpact": "5%–10% reduction in HVAC energy consumption",
+          "estimatedCo2SavingKgPerYear": 180,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Clean filters and seal air leaks",
+          "description": "Clean AC/furnace filters every 1–2 months and apply weatherstripping to drafty doors and windows.",
+          "difficulty": "medium",
+          "estimatedImpact": "Up to 15% improvement in heating/cooling efficiency",
+          "estimatedCo2SavingKgPerYear": 140,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 9,
+        "costSavingLevel": "high",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 320
+      },
+      "sdgs": [
+        {
+          "number": 7,
+          "reason": "Directly reduces peak electricity and fuel demand for indoor climate control."
+        },
+        {
+          "number": 11,
+          "reason": "Supports energy-efficient, resilient housing in urban communities."
+        },
+        {
+          "number": 13,
+          "reason": "Cuts significant carbon emissions from space heating and cooling."
+        }
+      ]
+    },
+    {
+      "id": "energy-solar-and-renewables",
+      "topic": "Adopt Solar Power and Renewable Electricity",
+      "category": "energy",
+      "summary": "Shifting from fossil-fuel electricity to rooftop solar, community solar, or green utility tariffs decarbonizes your energy footprint over the long term.",
+      "keywords": [
+        "solar",
+        "panel",
+        "panels",
+        "renewable",
+        "clean energy",
+        "green power",
+        "grid",
+        "rooftop",
+        "inverter",
+        "energy"
+      ],
+      "intents": ["reduce_energy", "reduce_carbon", "home_efficiency", "save_money"],
+      "actions": [
+        {
+          "title": "Opt into a green utility tariff or community solar",
+          "description": "Check if your electricity provider offers a 100% renewable plan or a shared community solar subscription with no rooftop installation required.",
+          "difficulty": "easy",
+          "estimatedImpact": "Eliminates most Scope 2 household electricity emissions",
+          "estimatedCo2SavingKgPerYear": 900,
+          "timeframe": "short_term"
+        },
+        {
+          "title": "Evaluate rooftop solar installation",
+          "description": "Request solar irradiance quotes and review local net-metering incentives to offset daytime household demand.",
+          "difficulty": "hard",
+          "estimatedImpact": "60%–90% reduction in grid electricity reliance",
+          "estimatedCo2SavingKgPerYear": 1800,
+          "timeframe": "long_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 10,
+        "costSavingLevel": "high",
+        "difficulty": "hard",
+        "co2PotentialKgPerYear": 1800
+      },
+      "sdgs": [
+        {
+          "number": 7,
+          "reason": "Expands direct adoption of affordable and clean renewable energy."
+        },
+        {
+          "number": 13,
+          "reason": "Displaces fossil-fuel generation and dramatically cuts carbon emissions."
+        }
+      ]
+    },
+    {
+      "id": "waste-single-use-plastic",
+      "topic": "Eliminate Single-Use Plastics",
+      "category": "waste",
+      "summary": "Replacing disposable bags, bottles, straws, and cutlery with durable reusables keeps plastics out of landfills and waterways.",
+      "keywords": [
+        "plastic",
+        "plastics",
+        "bag",
+        "bags",
+        "bottle",
+        "bottles",
+        "straw",
+        "disposable",
+        "single-use",
+        "packaging",
+        "waste",
+        "trash",
+        "litter"
+      ],
+      "intents": ["reduce_waste", "sustainable_shopping", "protect_nature"],
+      "actions": [
+        {
+          "title": "Carry a reusable bottle and tote kit",
+          "description": "Keep a stainless steel water bottle and two foldable shopping totes in your backpack or car for everyday errands.",
+          "difficulty": "easy",
+          "estimatedImpact": "Prevents 150–300 single-use plastic items per year",
+          "estimatedCo2SavingKgPerYear": 25,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Switch to refillable household essentials",
+          "description": "Buy soap, detergent, and pantry staples from bulk refill stations or choose concentrated tablet refills.",
+          "difficulty": "medium",
+          "estimatedImpact": "Cuts household plastic packaging by up to 50%",
+          "estimatedCo2SavingKgPerYear": 40,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 8,
+        "costSavingLevel": "medium",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 65
+      },
+      "sdgs": [
+        {
+          "number": 12,
+          "reason": "Encourages responsible consumption and reduces disposable packaging waste."
+        },
+        {
+          "number": 14,
+          "reason": "Prevents plastic debris from polluting rivers, coasts, and marine ecosystems."
+        }
+      ]
+    },
+    {
+      "id": "waste-composting-organics",
+      "topic": "Compost Food Scraps and Organic Waste",
+      "category": "waste",
+      "summary": "Diverting kitchen scraps from landfills prevents methane emissions and creates nutrient-rich soil for plants and gardens.",
+      "keywords": [
+        "compost",
+        "composting",
+        "organic",
+        "scraps",
+        "food waste",
+        "kitchen",
+        "soil",
+        "landfill",
+        "methane",
+        "waste"
+      ],
+      "intents": ["reduce_waste", "reduce_carbon", "sustainable_food"],
+      "actions": [
+        {
+          "title": "Start a countertop scrap bin",
+          "description": "Separate fruit peels, vegetable trimmings, coffee grounds, and eggshells for a balcony compost tumbler or municipal organics pickup.",
+          "difficulty": "easy",
+          "estimatedImpact": "Diverts 25%–35% of household waste from landfills",
+          "estimatedCo2SavingKgPerYear": 110,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Set up home vermicomposting or a garden pile",
+          "description": "Use a balanced mix of green scraps and brown carbon materials (dry leaves, shredded cardboard) to produce finished compost in 2–4 months.",
+          "difficulty": "medium",
+          "estimatedImpact": "Turns organic waste into free natural fertilizer",
+          "estimatedCo2SavingKgPerYear": 160,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 8,
+        "costSavingLevel": "low",
+        "difficulty": "medium",
+        "co2PotentialKgPerYear": 160
+      },
+      "sdgs": [
+        {
+          "number": 12,
+          "reason": "Reduces organic waste sent to landfills and closes nutrient loops."
+        },
+        {
+          "number": 13,
+          "reason": "Prevents potent methane emissions created by anaerobic decomposition."
+        },
+        {
+          "number": 15,
+          "reason": "Restores soil health and reduces reliance on synthetic fertilizers."
+        }
+      ]
+    },
+    {
+      "id": "waste-recycling-ewaste",
+      "topic": "Recycle Properly and Manage E-Waste",
+      "category": "waste",
+      "summary": "Clean sorting prevents recycling contamination, while responsible e-waste recycling recovers valuable metals and keeps toxic chemicals out of soil.",
+      "keywords": [
+        "recycle",
+        "recycling",
+        "ewaste",
+        "e-waste",
+        "electronics",
+        "battery",
+        "batteries",
+        "phone",
+        "laptop",
+        "cardboard",
+        "paper",
+        "glass",
+        "metal",
+        "waste"
+      ],
+      "intents": ["reduce_waste", "sustainable_shopping"],
+      "actions": [
+        {
+          "title": "Rinse and sort recyclables correctly",
+          "description": "Empty and lightly rinse containers, flatten cardboard boxes, and avoid putting greasy pizza boxes or thin film bags in curbside bins.",
+          "difficulty": "easy",
+          "estimatedImpact": "Reduces recycling contamination and increases recovery rates",
+          "estimatedCo2SavingKgPerYear": 85,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Use certified e-waste drop-off points",
+          "description": "Take dead batteries, cables, phones, and old appliances to certified collection centers or manufacturer trade-in programs.",
+          "difficulty": "easy",
+          "estimatedImpact": "Recovers rare metals and prevents hazardous leachate",
+          "estimatedCo2SavingKgPerYear": 60,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 7,
+        "costSavingLevel": "low",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 145
+      },
+      "sdgs": [
+        {
+          "number": 12,
+          "reason": "Promotes circular material recovery and safe handling of hazardous electronics."
+        },
+        {
+          "number": 11,
+          "reason": "Improves municipal solid waste management and urban cleanliness."
+        }
+      ]
+    },
+    {
+      "id": "water-conservation-home",
+      "topic": "Reduce Household Water Waste",
+      "category": "water",
+      "summary": "Fixing leaks, taking shorter showers, and adding low-flow aerators conserve freshwater and lower the energy used to pump and heat water.",
+      "keywords": [
+        "water",
+        "shower",
+        "faucet",
+        "tap",
+        "leak",
+        "leaks",
+        "toilet",
+        "flush",
+        "laundry",
+        "conservation",
+        "drought"
+      ],
+      "intents": ["save_water", "save_money", "home_efficiency"],
+      "actions": [
+        {
+          "title": "Install low-flow faucet aerators and showerheads",
+          "description": "Screw low-flow aerators onto kitchen and bathroom taps to cut flow rate without sacrificing water pressure.",
+          "difficulty": "easy",
+          "estimatedImpact": "Saves 15%–30% of indoor water usage",
+          "estimatedCo2SavingKgPerYear": 95,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Check and fix silent toilet and tap leaks",
+          "description": "Drop food coloring into the toilet tank—if color seeps into the bowl without flushing, replace the worn flapper.",
+          "difficulty": "medium",
+          "estimatedImpact": "Prevents thousands of liters of wasted water per year",
+          "estimatedCo2SavingKgPerYear": 40,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 8,
+        "costSavingLevel": "medium",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 135
+      },
+      "sdgs": [
+        {
+          "number": 6,
+          "reason": "Directly improves household water-use efficiency and preserves freshwater supplies."
+        },
+        {
+          "number": 13,
+          "reason": "Lowers energy required to treat, pump, and heat domestic hot water."
+        }
+      ]
+    },
+    {
+      "id": "water-rainwater-harvesting",
+      "topic": "Harvest Rainwater and Prevent Runoff",
+      "category": "water",
+      "summary": "Capturing roof runoff for garden irrigation conserves potable water, reduces stormwater runoff, and protects local waterways from pollution.",
+      "keywords": [
+        "rain",
+        "rainwater",
+        "harvesting",
+        "barrel",
+        "garden",
+        "irrigation",
+        "runoff",
+        "stormwater",
+        "water"
+      ],
+      "intents": ["save_water", "protect_nature", "community_action"],
+      "actions": [
+        {
+          "title": "Connect a rain barrel to a downspout",
+          "description": "Capture rainwater from a roof gutter with a screened barrel and use it to water plants and lawns during dry weeks.",
+          "difficulty": "medium",
+          "estimatedImpact": "Saves up to 2,000–5,000 liters of potable water per season",
+          "estimatedCo2SavingKgPerYear": 20,
+          "timeframe": "short_term"
+        },
+        {
+          "title": "Water plants in the early morning with drip irrigation",
+          "description": "Minimize evaporation loss by watering near roots before 9 AM rather than using midday sprinklers.",
+          "difficulty": "easy",
+          "estimatedImpact": "Cuts outdoor watering waste by 25%–50%",
+          "estimatedCo2SavingKgPerYear": 15,
+          "timeframe": "immediate"
+        }
+      ],
+      "metrics": {
+        "impactScore": 7,
+        "costSavingLevel": "medium",
+        "difficulty": "medium",
+        "co2PotentialKgPerYear": 35
+      },
+      "sdgs": [
+        {
+          "number": 6,
+          "reason": "Expands sustainable rainwater harvesting and reduces potable water strain."
+        },
+        {
+          "number": 11,
+          "reason": "Mitigates urban flooding and stormwater runoff."
+        },
+        {
+          "number": 14,
+          "reason": "Reduces polluted runoff flowing from streets into coastal and aquatic ecosystems."
+        }
+      ]
+    },
+    {
+      "id": "transport-public-active",
+      "topic": "Walk, Cycle, or Use Public Transit",
+      "category": "transport",
+      "summary": "Shifting short car trips to walking, biking, buses, or trains cuts tailpipe emissions, relieves traffic congestion, and improves air quality.",
+      "keywords": [
+        "transport",
+        "commute",
+        "bus",
+        "train",
+        "metro",
+        "bike",
+        "bicycle",
+        "cycle",
+        "walk",
+        "carpool",
+        "car",
+        "traffic",
+        "fuel",
+        "travel"
+      ],
+      "intents": ["sustainable_transport", "reduce_carbon", "save_money"],
+      "actions": [
+        {
+          "title": "Replace 2 short car trips per week with walking or biking",
+          "description": "Use active transport for errands under 3 km to eliminate cold-start car emissions and save fuel.",
+          "difficulty": "easy",
+          "estimatedImpact": "Cuts personal transport emissions by 10%–20%",
+          "estimatedCo2SavingKgPerYear": 260,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Combine transit or carpool for daily commutes",
+          "description": "Coordinate a shared commute with colleagues or use rail/bus routes for peak-hour travel.",
+          "difficulty": "medium",
+          "estimatedImpact": "Lowers per-person commute CO2 by 45%–75%",
+          "estimatedCo2SavingKgPerYear": 750,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 10,
+        "costSavingLevel": "high",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 1010
+      },
+      "sdgs": [
+        {
+          "number": 11,
+          "reason": "Advances safe, accessible, and sustainable urban transport systems."
+        },
+        {
+          "number": 13,
+          "reason": "Directly slashes greenhouse gas emissions from passenger vehicles."
+        },
+        {
+          "number": 3,
+          "reason": "Promotes physical activity and reduces harmful urban air pollution."
+        }
+      ]
+    },
+    {
+      "id": "transport-ev-and-eco-driving",
+      "topic": "Transition to Electric Vehicles and Eco-Driving",
+      "category": "transport",
+      "summary": "When driving is necessary, smooth eco-driving, proper tire pressure, and electric vehicles drastically reduce fuel use and local emissions.",
+      "keywords": [
+        "ev",
+        "electric vehicle",
+        "car",
+        "driving",
+        "fuel",
+        "gas",
+        "petrol",
+        "diesel",
+        "tire",
+        "hybrid",
+        "charging",
+        "transport"
+      ],
+      "intents": ["sustainable_transport", "reduce_carbon", "save_money"],
+      "actions": [
+        {
+          "title": "Adopt eco-driving and maintain tire pressure",
+          "description": "Accelerate gently, avoid unnecessary idling, and check tire pressure monthly to optimize fuel efficiency.",
+          "difficulty": "easy",
+          "estimatedImpact": "Improves fuel economy by 10%–15%",
+          "estimatedCo2SavingKgPerYear": 220,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Choose an EV or hybrid for your next vehicle",
+          "description": "Compare total cost of ownership, local subsidies, and charging access before replacing a combustion car.",
+          "difficulty": "hard",
+          "estimatedImpact": "Cuts lifecycle transport emissions by 50%–70% on clean grids",
+          "estimatedCo2SavingKgPerYear": 1900,
+          "timeframe": "long_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 9,
+        "costSavingLevel": "high",
+        "difficulty": "medium",
+        "co2PotentialKgPerYear": 1900
+      },
+      "sdgs": [
+        {
+          "number": 7,
+          "reason": "Shifts mobility away from petroleum toward clean electricity."
+        },
+        {
+          "number": 9,
+          "reason": "Encourages adoption of clean transport innovation and charging infrastructure."
+        },
+        {
+          "number": 13,
+          "reason": "Significantly reduces road-transport carbon dioxide emissions."
+        }
+      ]
+    },
+    {
+      "id": "food-plant-rich-diet",
+      "topic": "Shift Toward Plant-Rich Meals",
+      "category": "food",
+      "summary": "Swapping even a few meat-heavy meals each week for beans, lentils, vegetables, and whole grains is one of the highest-impact personal climate choices.",
+      "keywords": [
+        "food",
+        "diet",
+        "meat",
+        "beef",
+        "plant",
+        "plant-based",
+        "vegetarian",
+        "vegan",
+        "meal",
+        "protein",
+        "beans",
+        "lentils",
+        "eating"
+      ],
+      "intents": ["sustainable_food", "reduce_carbon", "save_money"],
+      "actions": [
+        {
+          "title": "Start with 2 plant-based days per week",
+          "description": "Try hearty plant proteins like chickpeas, tofu, or lentil curries instead of red meat twice a week.",
+          "difficulty": "easy",
+          "estimatedImpact": "Saves up to 350–500 kg CO2e per year",
+          "estimatedCo2SavingKgPerYear": 420,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Prioritize seasonal and local produce",
+          "description": "Buy in-season fruits and vegetables from nearby farmers markets to reduce cold-storage and transport footprints.",
+          "difficulty": "easy",
+          "estimatedImpact": "Lowers food-mile emissions and supports local agriculture",
+          "estimatedCo2SavingKgPerYear": 110,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 10,
+        "costSavingLevel": "medium",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 530
+      },
+      "sdgs": [
+        {
+          "number": 2,
+          "reason": "Promotes sustainable, resource-efficient food systems and food security."
+        },
+        {
+          "number": 12,
+          "reason": "Reduces land, water, and feed footprints associated with food production."
+        },
+        {
+          "number": 13,
+          "reason": "Cuts agricultural methane and deforestation-linked carbon emissions."
+        }
+      ]
+    },
+    {
+      "id": "food-prevent-waste",
+      "topic": "Cut Household Food Waste",
+      "category": "food",
+      "summary": "Roughly a third of food produced globally is lost or wasted. Meal planning and smart storage save money and shrink emissions.",
+      "keywords": [
+        "food waste",
+        "leftovers",
+        "expiry",
+        "spoil",
+        "fridge",
+        "grocery",
+        "groceries",
+        "meal plan",
+        "storage",
+        "food",
+        "waste"
+      ],
+      "intents": ["sustainable_food", "reduce_waste", "save_money"],
+      "actions": [
+        {
+          "title": "Plan meals and shop with a list",
+          "description": "Audit your fridge before grocery shopping and plan recipes around ingredients that need to be used first.",
+          "difficulty": "easy",
+          "estimatedImpact": "Reduces household food waste by 20%–35%",
+          "estimatedCo2SavingKgPerYear": 210,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Designate an 'eat first' shelf and freeze extras",
+          "description": "Label perishables clearly and freeze bread, herbs, and cooked portions before they spoil.",
+          "difficulty": "easy",
+          "estimatedImpact": "Extends shelf life and saves significant grocery spending",
+          "estimatedCo2SavingKgPerYear": 120,
+          "timeframe": "immediate"
+        }
+      ],
+      "metrics": {
+        "impactScore": 9,
+        "costSavingLevel": "high",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 330
+      },
+      "sdgs": [
+        {
+          "number": 2,
+          "reason": "Supports efficient use of edible food and global food-waste reduction targets."
+        },
+        {
+          "number": 12,
+          "reason": "Directly advances SDG 12.3 to halve per-capita food waste."
+        },
+        {
+          "number": 13,
+          "reason": "Avoids wasted farming energy and landfill methane emissions."
+        }
+      ]
+    },
+    {
+      "id": "consumption-sustainable-fashion",
+      "topic": "Practice Slow Fashion and Circular Consumption",
+      "category": "consumption",
+      "summary": "Extending the life of clothes, repairing goods, and buying secondhand reduce water use, textile waste, and manufacturing emissions.",
+      "keywords": [
+        "fashion",
+        "clothes",
+        "clothing",
+        "shopping",
+        "buy",
+        "secondhand",
+        "thrift",
+        "repair",
+        "fast fashion",
+        "textile",
+        "durable",
+        "minimalism"
+      ],
+      "intents": ["sustainable_shopping", "reduce_waste", "save_money"],
+      "actions": [
+        {
+          "title": "Repair, alter, or swap before replacing",
+          "description": "Patch small tears, replace buttons, or host a clothing swap with friends before buying new garments.",
+          "difficulty": "easy",
+          "estimatedImpact": "Doubling garment lifespan cuts its carbon footprint by ~44%",
+          "estimatedCo2SavingKgPerYear": 90,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Buy secondhand or durable natural fibers",
+          "description": "Apply a 30-day pause before impulse buys and check thrift stores or repairable brands first.",
+          "difficulty": "easy",
+          "estimatedImpact": "Substantially lowers textile waste and water footprint",
+          "estimatedCo2SavingKgPerYear": 130,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 8,
+        "costSavingLevel": "high",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 220
+      },
+      "sdgs": [
+        {
+          "number": 12,
+          "reason": "Promotes circular consumption, reuse, and reduced textile waste."
+        },
+        {
+          "number": 6,
+          "reason": "Avoids the heavy freshwater footprint of new cotton and fabric dyeing."
+        },
+        {
+          "number": 8,
+          "reason": "Encourages ethical, durable production over exploitative fast fashion."
+        }
+      ]
+    },
+    {
+      "id": "biodiversity-native-gardening",
+      "topic": "Support Pollinators and Urban Biodiversity",
+      "category": "biodiversity",
+      "summary": "Planting native flowers, avoiding harsh pesticides, and protecting urban trees create thriving habitats for bees, birds, and beneficial insects.",
+      "keywords": [
+        "biodiversity",
+        "nature",
+        "tree",
+        "trees",
+        "plant",
+        "plants",
+        "garden",
+        "native",
+        "pollinator",
+        "bee",
+        "bees",
+        "bird",
+        "pesticide",
+        "green space",
+        "ecosystem"
+      ],
+      "intents": ["protect_nature", "community_action"],
+      "actions": [
+        {
+          "title": "Plant native flowering species",
+          "description": "Add a window box, balcony planter, or garden patch with locally native blooms that feed pollinators across seasons.",
+          "difficulty": "easy",
+          "estimatedImpact": "Creates micro-habitats and lowers irrigation needs",
+          "estimatedCo2SavingKgPerYear": 25,
+          "timeframe": "short_term"
+        },
+        {
+          "title": "Eliminate synthetic garden pesticides",
+          "description": "Use companion planting, neem oil, or physical barriers instead of chemical sprays that harm bees and soil life.",
+          "difficulty": "easy",
+          "estimatedImpact": "Protects local pollinator populations and groundwater",
+          "estimatedCo2SavingKgPerYear": 15,
+          "timeframe": "immediate"
+        }
+      ],
+      "metrics": {
+        "impactScore": 7,
+        "costSavingLevel": "low",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 40
+      },
+      "sdgs": [
+        {
+          "number": 15,
+          "reason": "Conserves terrestrial biodiversity and restores pollinator habitats."
+        },
+        {
+          "number": 11,
+          "reason": "Expands urban green spaces that cool neighborhoods and absorb carbon."
+        }
+      ]
+    },
+    {
+      "id": "community-climate-action",
+      "topic": "Lead Local Sustainability and Community Initiatives",
+      "category": "community",
+      "summary": "Collective action multiplies individual impact through neighborhood cleanups, tool libraries, campus eco-clubs, and local policy advocacy.",
+      "keywords": [
+        "community",
+        "neighborhood",
+        "volunteer",
+        "cleanup",
+        "campus",
+        "school",
+        "office",
+        "workplace",
+        "awareness",
+        "policy",
+        "share",
+        "library",
+        "climate"
+      ],
+      "intents": ["community_action", "reduce_waste", "reduce_carbon"],
+      "actions": [
+        {
+          "title": "Organize or join a neighborhood cleanup or repair café",
+          "description": "Partner with local groups to clear litter from parks or help residents fix broken appliances and electronics.",
+          "difficulty": "medium",
+          "estimatedImpact": "Engages dozens of residents and diverts community waste",
+          "estimatedCo2SavingKgPerYear": 150,
+          "timeframe": "short_term"
+        },
+        {
+          "title": "Advocate for workplace or campus sustainability goals",
+          "description": "Propose LED retrofits, clearly labeled recycling stations, bike racks, or plant-forward catering options.",
+          "difficulty": "medium",
+          "estimatedImpact": "Scales eco-habits across hundreds of people",
+          "estimatedCo2SavingKgPerYear": 500,
+          "timeframe": "long_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 9,
+        "costSavingLevel": "low",
+        "difficulty": "medium",
+        "co2PotentialKgPerYear": 650
+      },
+      "sdgs": [
+        {
+          "number": 11,
+          "reason": "Strengthens inclusive, resilient, and sustainable local communities."
+        },
+        {
+          "number": 13,
+          "reason": "Builds collective climate literacy and accelerates local action."
+        },
+        {
+          "number": 17,
+          "reason": "Fosters partnerships between residents, schools, businesses, and local bodies."
+        }
+      ]
+    },
+    {
+      "id": "consumption-circular-economy",
+      "topic": "Embrace Circular Economy: Repair, Refurbish, and Share",
+      "category": "consumption",
+      "summary": "Keeping products in use longer through repair, refurbishment, rental, and sharing cuts raw-material extraction, manufacturing emissions, and landfill waste.",
+      "keywords": [
+        "circular economy",
+        "circular",
+        "upcycle",
+        "refurbished",
+        "refurbish",
+        "repair",
+        "reuse",
+        "share",
+        "sharing",
+        "rental",
+        "borrow",
+        "tool library",
+        "zero waste",
+        "waste"
+      ],
+      "intents": ["reduce_waste", "sustainable_shopping", "save_money"],
+      "actions": [
+        {
+          "title": "Buy refurbished electronics and borrow rarely used tools",
+          "description": "Choose certified refurbished laptops or phones and borrow specialty tools or camping gear from neighbors or a local tool library instead of buying new.",
+          "difficulty": "easy",
+          "estimatedImpact": "Saves 70%–80% of embodied manufacturing carbon per device",
+          "estimatedCo2SavingKgPerYear": 180,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Repair and upcycle household items first",
+          "description": "Use free online repair guides or community repair cafés to fix small appliances, furniture, and gadgets before replacing them.",
+          "difficulty": "medium",
+          "estimatedImpact": "Extends product lifespan and diverts bulky waste from landfills",
+          "estimatedCo2SavingKgPerYear": 110,
+          "timeframe": "short_term"
+        }
+      ],
+      "metrics": {
+        "impactScore": 9,
+        "costSavingLevel": "high",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 290
+      },
+      "sdgs": [
+        {
+          "number": 12,
+          "reason": "Directly advances circular resource loops and waste prevention."
+        },
+        {
+          "number": 9,
+          "reason": "Encourages durable, repairable product design and sustainable consumption models."
+        },
+        {
+          "number": 13,
+          "reason": "Reduces embodied emissions from extracting and manufacturing new goods."
+        }
+      ]
+    },
+    {
+      "id": "energy-green-tech-smart-home",
+      "topic": "Use Green Tech and Smart Energy Controls",
+      "category": "energy",
+      "summary": "Smart plugs, energy-efficient appliances, and lower-impact digital habits cut hidden standby power ('vampire loads') and make clean technology work smarter.",
+      "keywords": [
+        "green tech",
+        "smart",
+        "smart plug",
+        "smart home",
+        "tech",
+        "technology",
+        "appliance",
+        "appliances",
+        "standby",
+        "vampire",
+        "cloud",
+        "digital",
+        "device",
+        "laptop",
+        "energy",
+        "electricity"
+      ],
+      "intents": ["reduce_energy", "home_efficiency", "reduce_carbon", "save_money"],
+      "actions": [
+        {
+          "title": "Eliminate standby power with smart power strips",
+          "description": "Plug TVs, consoles, chargers, and desk gear into smart or switched power strips so idle electronics stop drawing electricity overnight.",
+          "difficulty": "easy",
+          "estimatedImpact": "Cuts household standby electricity use by 5%–10%",
+          "estimatedCo2SavingKgPerYear": 85,
+          "timeframe": "immediate"
+        },
+        {
+          "title": "Enable device power-saving modes and clean cloud clutter",
+          "description": "Turn on automatic sleep timers, lower screen brightness, and delete redundant cloud backups to reduce device and data-center energy use.",
+          "difficulty": "easy",
+          "estimatedImpact": "Lowers ongoing digital and device energy demand",
+          "estimatedCo2SavingKgPerYear": 35,
+          "timeframe": "immediate"
+        }
+      ],
+      "metrics": {
+        "impactScore": 8,
+        "costSavingLevel": "medium",
+        "difficulty": "easy",
+        "co2PotentialKgPerYear": 120
+      },
+      "sdgs": [
+        {
+          "number": 7,
+          "reason": "Improves household energy efficiency using modern smart controls."
+        },
+        {
+          "number": 9,
+          "reason": "Promotes clean, resource-efficient technology adoption."
+        },
+        {
+          "number": 13,
+          "reason": "Reduces electricity-related carbon emissions from idle devices."
+        }
+      ]
+    }
+  ]
+}
